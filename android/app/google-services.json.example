@@ -1,0 +1,18 @@
+{
+  "project_info": {
+    "project_number": "123456789",
+    "project_id": "project-123456789",
+    "storage_bucket": "project-123456789.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:xxxxxxxxxxxxxxxx",
+        "android_client_info": {
+          "package_name": "com.resolvezee"
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
